@@ -1,0 +1,39 @@
+{
+  "name": "bid-evaluation-desktop",
+  "version": "1.0.0",
+  "description": "Bid Evaluation Desktop Application (1S1E Public Procurement)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "author": "Manmohan Singh Khadka",
+  "license": "Proprietary",
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "np.gov.karnali.bidevaluation",
+    "productName": "Bid Evaluation",
+    "files": [
+      "main.js",
+      "preload.js",
+      "Bid_Evaluation.html",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Bid Evaluation"
+    }
+  }
+}

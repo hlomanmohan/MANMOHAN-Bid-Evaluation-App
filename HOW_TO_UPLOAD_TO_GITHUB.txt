@@ -1,0 +1,22 @@
+========================================================================
+  HOW TO GET YOUR WINDOWS SETUP.EXE FOR FREE ON GITHUB (3 MINUTES)
+========================================================================
+
+1. Extract this ZIP folder on your PC.
+2. Go to https://github.com -> Click "+" -> "New repository".
+   - Name: bid-evaluation-app
+   - Click "Create repository".
+3. Click "uploading an existing file" and drag ALL extracted items into
+   GitHub (Bid_Evaluation.html, package.json, main.js, preload.js, and
+   the .github folder). Click "Commit changes".
+   * Tip: If Windows hides the ".github" folder, enable "Hidden items"
+     in File Explorer -> View, OR click "Add file -> Create new file"
+     on GitHub, name it ".github/workflows/build-exe.yml", and paste
+     the contents of build-exe.yml.
+4. Click the "Actions" tab at the top of your GitHub repository.
+5. Wait ~2-3 minutes for the green checkmark, click the run, and
+   download "Bid-Evaluation-Windows-Setup" under Artifacts.
+   Inside are BOTH:
+     - Bid Evaluation Setup 1.0.0.exe  (Full Windows Installer)
+     - Bid Evaluation 1.0.0.exe        (Portable Single-File App)
+========================================================================
